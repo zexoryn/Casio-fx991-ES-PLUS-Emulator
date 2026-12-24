@@ -1,0 +1,6 @@
+{
+  "name": "Scientific Calculator fx-991ES PLUS 2nd Ed. Emulator",
+  "description": "High-fidelity browser-based scientific calculator emulator inspired by the fx-991ES PLUS (2nd edition) with Natural-V.P.A.M. rendering, exact rational math, 8 operating modes, 40 constants, and 40 metric conversions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
