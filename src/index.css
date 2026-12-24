@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import "./styles/calculator.css";
+
+@layer base {
+  html, body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #eef1f4;
+    color: #181c22;
+    -webkit-font-smoothing: antialiased;
+  }
+}
